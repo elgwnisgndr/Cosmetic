@@ -1,0 +1,32 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+header .container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background-color: white;
+  color: black;
+  background-color: aqua;
+}
+header .container .logoBox img {
+  display: flex;
+  margin-left: 10ch;
+  height: 52px;
+}
+header .container .logo-text {
+  display: flex;
+  align-items: center;
+  margin-right: 125ch;
+}
+header .container nav ul{
+    display: flex;
+    text-align: center;
+    list-style: none ;
+    gap: 30px;
+    
+}
